@@ -1,0 +1,13 @@
+# ModelSim / Questa generated files
+work/
+transcript
+*.wlf
+*.vcd
+*.wlf
+*.mpf.bak
+*.cr.mti
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+.vscode/
